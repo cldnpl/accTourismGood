@@ -1,0 +1,42 @@
+[
+  {
+    "Nome_Locale": "Centimeter",
+    "Città": "Vienna",
+    "Giudizio_Qualitativo": "Ottimo",
+    "Piatto_Citato": "Schnitzel coi fiocchi",
+    "latitudine": 48.2073,
+    "longitudine": 16.3577
+  },
+  {
+    "Nome_Locale": "Pizza Bussi Ciao",
+    "Città": "Vienna",
+    "Giudizio_Qualitativo": "Ottimo",
+    "Piatto_Citato": "pizza senza glutine",
+    "latitudine": 48.2052,
+    "longitudine": 16.3768
+  },
+  {
+    "Nome_Locale": "Zoom Wall",
+    "Città": "Vienna",
+    "Giudizio_Qualitativo": "Cattivo",
+    "Piatto_Citato": "sapori distanti dai nostri",
+    "latitudine": 48.2155,
+    "longitudine": 16.3980
+  },
+  {
+    "Nome_Locale": "Blue Orange",
+    "Città": "Vienna",
+    "Giudizio_Qualitativo": "Ottimo",
+    "Piatto_Citato": "bagel all'italiana e americano",
+    "latitudine": 48.1965,
+    "longitudine": 16.3719
+  },
+  {
+    "Nome_Locale": "Mc Donald's",
+    "Città": "Vienna",
+    "Giudizio_Qualitativo": "Ottimo",
+    "Piatto_Citato": "panino",
+    "latitudine": 48.2201, 
+    "longitudine": 16.3405
+  }
+]
